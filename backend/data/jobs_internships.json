@@ -1,0 +1,706 @@
+[
+  {
+    "id": "INT_BACKEND_NODE_016",
+    "type": "internship",
+    "title": "Backend Developer Intern (Node.js)",
+    "company": "DevNest",
+    "location": "Remote",
+    "work_mode": ["WFH"],
+    "duration_months": 3,
+    "eligibility": {
+      "education_levels": ["UG", "PG"],
+      "min_experience": 0,
+      "max_experience": 1,
+      "skills_required": ["JavaScript", "Node.js", "SQL", "Git"]
+    },
+    "package": {
+      "type": "stipend",
+      "amount_per_month": 15000
+    },
+    "application": {
+      "end_date": "2026-01-20",
+      "link": "https://devnest.com/backend-intern"
+    }
+  },
+
+  {
+    "id": "INT_DATA_SCIENCE_017",
+    "type": "internship",
+    "title": "Data Science Intern",
+    "company": "InsightLabs",
+    "location": "Remote",
+    "work_mode": ["WFH", "Hybrid"],
+    "duration_months": 6,
+    "eligibility": {
+      "education_levels": ["UG", "PG"],
+      "min_experience": 0,
+      "max_experience": 1,
+      "skills_required": ["Python", "SQL", "Machine Learning", "Pandas"]
+    },
+    "package": {
+      "type": "stipend",
+      "amount_per_month": 16000
+    },
+    "application": {
+      "end_date": "2026-02-05",
+      "link": "https://insightlabs.com/ds-intern"
+    }
+  },
+
+  {
+    "id": "INT_FRONTEND_WEB_018",
+    "type": "internship",
+    "title": "Web Developer Intern",
+    "company": "PixelSoft",
+    "location": "Remote",
+    "work_mode": ["WFH"],
+    "duration_months": 3,
+    "eligibility": {
+      "education_levels": ["UG"],
+      "min_experience": 0,
+      "max_experience": 1,
+      "skills_required": ["HTML", "CSS", "JavaScript", "React", "Git"]
+    },
+    "package": {
+      "type": "stipend",
+      "amount_per_month": 13000
+    },
+    "application": {
+      "end_date": "2026-01-25",
+      "link": "https://pixelsoft.com/web-intern"
+    }
+  },
+
+  {
+    "id": "JOB_BACKEND_PYTHON_019",
+    "type": "job",
+    "title": "Backend Engineer (Python)",
+    "company": "CoreSystems",
+    "location": "Pune",
+    "work_mode": ["Office", "Hybrid"],
+    "eligibility": {
+      "education_levels": ["UG", "PG"],
+      "min_experience": 1,
+      "max_experience": 3,
+      "skills_required": ["Python", "SQL", "Docker", "Git"]
+    },
+    "package": {
+      "type": "salary",
+      "lpa": 8
+    },
+    "application": {
+      "end_date": "2026-03-01",
+      "link": "https://coresystems.com/python-backend"
+    }
+  },
+
+  {
+    "id": "JOB_FRONTEND_REACT_020",
+    "type": "job",
+    "title": "Frontend Engineer (React)",
+    "company": "UIWorks",
+    "location": "Bangalore",
+    "work_mode": ["Office", "Hybrid"],
+    "eligibility": {
+      "education_levels": ["UG"],
+      "min_experience": 1,
+      "max_experience": 2,
+      "skills_required": ["JavaScript", "React", "HTML", "CSS", "Git"]
+    },
+    "package": {
+      "type": "salary",
+      "lpa": 6
+    },
+    "application": {
+      "end_date": "2026-02-18",
+      "link": "https://uiworks.com/frontend-react"
+    }
+  },
+
+  {
+    "id": "JOB_FULLSTACK_JS_021",
+    "type": "job",
+    "title": "Full Stack Developer (JS)",
+    "company": "WebCore",
+    "location": "Remote",
+    "work_mode": ["WFH"],
+    "eligibility": {
+      "education_levels": ["UG", "PG"],
+      "min_experience": 1,
+      "max_experience": 3,
+      "skills_required": ["JavaScript", "React", "Node.js", "SQL"]
+    },
+    "package": {
+      "type": "salary",
+      "lpa": 9
+    },
+    "application": {
+      "end_date": "2026-03-10",
+      "link": "https://webcore.com/fullstack-js"
+    }
+  },
+
+  {
+    "id": "INT_ANALYTICS_022",
+    "type": "internship",
+    "title": "Business Analytics Intern",
+    "company": "BizMetrics",
+    "location": "Mumbai",
+    "work_mode": ["Office", "Hybrid"],
+    "duration_months": 4,
+    "eligibility": {
+      "education_levels": ["UG", "PG"],
+      "min_experience": 0,
+      "max_experience": 1,
+      "skills_required": ["Excel", "SQL", "Python"]
+    },
+    "package": {
+      "type": "stipend",
+      "amount_per_month": 14000
+    },
+    "application": {
+      "end_date": "2026-02-12",
+      "link": "https://bizmetrics.com/analytics-intern"
+    }
+  },
+
+  {
+    "id": "JOB_ML_ENGINEER_023",
+    "type": "job",
+    "title": "Machine Learning Engineer",
+    "company": "PredictAI",
+    "location": "Bangalore",
+    "work_mode": ["Office"],
+    "eligibility": {
+      "education_levels": ["UG", "PG"],
+      "min_experience": 1,
+      "max_experience": 3,
+      "skills_required": ["Python", "Machine Learning", "SQL", "Docker"]
+    },
+    "package": {
+      "type": "salary",
+      "lpa": 11
+    },
+    "application": {
+      "end_date": "2026-01-30",
+      "link": "https://predictai.com/ml-engineer"
+    }
+  },
+
+  {
+    "id": "INT_SOFTWARE_TESTING_024",
+    "type": "internship",
+    "title": "Software Testing Intern",
+    "company": "QualiTestX",
+    "location": "Remote",
+    "work_mode": ["WFH"],
+    "duration_months": 3,
+    "eligibility": {
+      "education_levels": ["UG"],
+      "min_experience": 0,
+      "max_experience": 1,
+      "skills_required": ["Manual Testing", "SQL", "Git"]
+    },
+    "package": {
+      "type": "stipend",
+      "amount_per_month": 12000
+    },
+    "application": {
+      "end_date": "2026-02-22",
+      "link": "https://qualitestx.com/testing-intern"
+    }
+  },
+
+  {
+    "id": "JOB_SOFTWARE_ENGINEER_025",
+    "type": "job",
+    "title": "Software Engineer",
+    "company": "NextGenTech",
+    "location": "Chennai",
+    "work_mode": ["Office", "Hybrid"],
+    "eligibility": {
+      "education_levels": ["UG"],
+      "min_experience": 0,
+      "max_experience": 2,
+      "skills_required": ["Python", "JavaScript", "SQL", "Git"]
+    },
+    "package": {
+      "type": "salary",
+      "lpa": 5
+    },
+    "application": {
+      "end_date": "2026-03-15",
+      "link": "https://nextgentech.com/software-engineer"
+    }
+  }
+,
+  {
+    "id": "INT_BACKEND_PYTHON_026",
+    "type": "internship",
+    "title": "Backend Developer Intern (Python)",
+    "company": "APIHub",
+    "location": "Remote",
+    "work_mode": ["WFH"],
+    "duration_months": 4,
+    "eligibility": {
+      "education_levels": ["UG", "PG"],
+      "min_experience": 0,
+      "max_experience": 1,
+      "skills_required": ["Python", "SQL", "Git"]
+    },
+    "package": {
+      "type": "stipend",
+      "amount_per_month": 15000
+    },
+    "application": {
+      "end_date": "2026-02-10",
+      "link": "https://apihub.com/python-intern"
+    }
+  },
+
+  {
+    "id": "INT_FULLSTACK_027",
+    "type": "internship",
+    "title": "Full Stack Developer Intern",
+    "company": "Buildify",
+    "location": "Remote",
+    "work_mode": ["WFH", "Hybrid"],
+    "duration_months": 6,
+    "eligibility": {
+      "education_levels": ["UG"],
+      "min_experience": 0,
+      "max_experience": 1,
+      "skills_required": ["JavaScript", "React", "Node.js", "SQL"]
+    },
+    "package": {
+      "type": "stipend",
+      "amount_per_month": 18000
+    },
+    "application": {
+      "end_date": "2026-03-01",
+      "link": "https://buildify.com/fullstack-intern"
+    }
+  },
+
+  {
+    "id": "INT_DATA_ANALYST_028",
+    "type": "internship",
+    "title": "Data Analyst Intern",
+    "company": "StatLogic",
+    "location": "Bangalore",
+    "work_mode": ["Office", "Hybrid"],
+    "duration_months": 3,
+    "eligibility": {
+      "education_levels": ["UG", "PG"],
+      "min_experience": 0,
+      "max_experience": 1,
+      "skills_required": ["Python", "SQL", "Excel"]
+    },
+    "package": {
+      "type": "stipend",
+      "amount_per_month": 14000
+    },
+    "application": {
+      "end_date": "2026-01-25",
+      "link": "https://statlogic.com/data-intern"
+    }
+  },
+
+  {
+    "id": "JOB_BACKEND_NODE_029",
+    "type": "job",
+    "title": "Backend Developer (Node.js)",
+    "company": "ServerSide",
+    "location": "Noida",
+    "work_mode": ["Office", "Hybrid"],
+    "eligibility": {
+      "education_levels": ["UG"],
+      "min_experience": 1,
+      "max_experience": 3,
+      "skills_required": ["JavaScript", "Node.js", "SQL", "Docker"]
+    },
+    "package": {
+      "type": "salary",
+      "lpa": 7
+    },
+    "application": {
+      "end_date": "2026-03-05",
+      "link": "https://serverside.com/backend-node"
+    }
+  },
+
+  {
+    "id": "JOB_DATA_ANALYST_030",
+    "type": "job",
+    "title": "Data Analyst",
+    "company": "InsightCorp",
+    "location": "Gurgaon",
+    "work_mode": ["Office", "Hybrid"],
+    "eligibility": {
+      "education_levels": ["UG", "PG"],
+      "min_experience": 0,
+      "max_experience": 2,
+      "skills_required": ["Python", "SQL", "Excel", "Git"]
+    },
+    "package": {
+      "type": "salary",
+      "lpa": 6
+    },
+    "application": {
+      "end_date": "2026-02-28",
+      "link": "https://insightcorp.com/data-analyst"
+    }
+  },
+
+  {
+    "id": "JOB_FULLSTACK_MERN_031",
+    "type": "job",
+    "title": "MERN Stack Developer",
+    "company": "CodeBridge",
+    "location": "Remote",
+    "work_mode": ["WFH"],
+    "eligibility": {
+      "education_levels": ["UG", "PG"],
+      "min_experience": 1,
+      "max_experience": 3,
+      "skills_required": ["JavaScript", "React", "Node.js", "MongoDB"]
+    },
+    "package": {
+      "type": "salary",
+      "lpa": 9
+    },
+    "application": {
+      "end_date": "2026-03-12",
+      "link": "https://codebridge.com/mern-dev"
+    }
+  },
+
+  {
+    "id": "INT_ML_DATA_032",
+    "type": "internship",
+    "title": "Machine Learning Intern",
+    "company": "ModelWorks",
+    "location": "Remote",
+    "work_mode": ["WFH"],
+    "duration_months": 5,
+    "eligibility": {
+      "education_levels": ["UG", "PG"],
+      "min_experience": 0,
+      "max_experience": 1,
+      "skills_required": ["Python", "Machine Learning", "SQL"]
+    },
+    "package": {
+      "type": "stipend",
+      "amount_per_month": 17000
+    },
+    "application": {
+      "end_date": "2026-02-18",
+      "link": "https://modelworks.ai/ml-intern"
+    }
+  },
+
+  {
+    "id": "JOB_ML_ENGINEER_033",
+    "type": "job",
+    "title": "Machine Learning Engineer",
+    "company": "SmartPredict",
+    "location": "Bangalore",
+    "work_mode": ["Office"],
+    "eligibility": {
+      "education_levels": ["UG", "PG"],
+      "min_experience": 1,
+      "max_experience": 3,
+      "skills_required": ["Python", "Machine Learning", "Docker", "SQL"]
+    },
+    "package": {
+      "type": "salary",
+      "lpa": 12
+    },
+    "application": {
+      "end_date": "2026-01-30",
+      "link": "https://smartpredict.ai/ml-engineer"
+    }
+  },
+
+  {
+    "id": "INT_SOFTWARE_SUPPORT_034",
+    "type": "internship",
+    "title": "Software Support Intern",
+    "company": "HelpDeskPro",
+    "location": "Chennai",
+    "work_mode": ["Office"],
+    "duration_months": 3,
+    "eligibility": {
+      "education_levels": ["UG"],
+      "min_experience": 0,
+      "max_experience": 1,
+      "skills_required": ["SQL", "Excel", "Communication"]
+    },
+    "package": {
+      "type": "stipend",
+      "amount_per_month": 11000
+    },
+    "application": {
+      "end_date": "2026-02-15",
+      "link": "https://helpdeskpro.com/support-intern"
+    }
+  },
+
+  {
+    "id": "JOB_ASSOC_SOFTWARE_035",
+    "type": "job",
+    "title": "Associate Software Engineer",
+    "company": "TechLine",
+    "location": "Kolkata",
+    "work_mode": ["Office", "Hybrid"],
+    "eligibility": {
+      "education_levels": ["UG"],
+      "min_experience": 0,
+      "max_experience": 1,
+      "skills_required": ["Python", "JavaScript", "SQL", "Git"]
+    },
+    "package": {
+      "type": "salary",
+      "lpa": 4.5
+    },
+    "application": {
+      "end_date": "2026-03-20",
+      "link": "https://techline.com/associate-engineer"
+    }
+  },
+  {
+    "id": "INT_WEB_DEV_036",
+    "type": "internship",
+    "title": "Web Development Intern",
+    "company": "WebSprint",
+    "location": "Remote",
+    "work_mode": ["WFH"],
+    "duration_months": 3,
+    "eligibility": {
+      "education_levels": ["UG"],
+      "min_experience": 0,
+      "max_experience": 1,
+      "skills_required": ["HTML", "CSS", "JavaScript", "Git"]
+    },
+    "package": {
+      "type": "stipend",
+      "amount_per_month": 12000
+    },
+    "application": {
+      "end_date": "2026-01-18",
+      "link": "https://websprint.com/web-intern"
+    }
+  },
+
+  {
+    "id": "INT_SQL_ANALYST_037",
+    "type": "internship",
+    "title": "SQL & Reporting Intern",
+    "company": "DataSheets",
+    "location": "Gurgaon",
+    "work_mode": ["Office", "Hybrid"],
+    "duration_months": 4,
+    "eligibility": {
+      "education_levels": ["UG", "PG"],
+      "min_experience": 0,
+      "max_experience": 1,
+      "skills_required": ["SQL", "Excel", "Python"]
+    },
+    "package": {
+      "type": "stipend",
+      "amount_per_month": 14000
+    },
+    "application": {
+      "end_date": "2026-02-08",
+      "link": "https://datasheets.com/sql-intern"
+    }
+  },
+
+  {
+    "id": "INT_REACT_UI_038",
+    "type": "internship",
+    "title": "React UI Intern",
+    "company": "DesignFlow",
+    "location": "Remote",
+    "work_mode": ["WFH", "Hybrid"],
+    "duration_months": 5,
+    "eligibility": {
+      "education_levels": ["UG"],
+      "min_experience": 0,
+      "max_experience": 1,
+      "skills_required": ["JavaScript", "React", "CSS", "Git"]
+    },
+    "package": {
+      "type": "stipend",
+      "amount_per_month": 16000
+    },
+    "application": {
+      "end_date": "2026-02-25",
+      "link": "https://designflow.com/react-intern"
+    }
+  },
+
+  {
+    "id": "JOB_PYTHON_DEV_039",
+    "type": "job",
+    "title": "Python Developer",
+    "company": "LogicBase",
+    "location": "Ahmedabad",
+    "work_mode": ["Office", "Hybrid"],
+    "eligibility": {
+      "education_levels": ["UG", "PG"],
+      "min_experience": 1,
+      "max_experience": 3,
+      "skills_required": ["Python", "SQL", "Git", "Docker"]
+    },
+    "package": {
+      "type": "salary",
+      "lpa": 7.5
+    },
+    "application": {
+      "end_date": "2026-03-08",
+      "link": "https://logicbase.com/python-dev"
+    }
+  },
+
+  {
+    "id": "JOB_JS_DEVELOPER_040",
+    "type": "job",
+    "title": "JavaScript Developer",
+    "company": "ScriptWorks",
+    "location": "Indore",
+    "work_mode": ["Office"],
+    "eligibility": {
+      "education_levels": ["UG"],
+      "min_experience": 0,
+      "max_experience": 2,
+      "skills_required": ["JavaScript", "HTML", "CSS", "Git"]
+    },
+    "package": {
+      "type": "salary",
+      "lpa": 5
+    },
+    "application": {
+      "end_date": "2026-02-20",
+      "link": "https://scriptworks.com/js-dev"
+    }
+  },
+
+  {
+    "id": "JOB_DATA_SCIENCE_041",
+    "type": "job",
+    "title": "Data Scientist",
+    "company": "AnalytIQ",
+    "location": "Bangalore",
+    "work_mode": ["Office", "Hybrid"],
+    "eligibility": {
+      "education_levels": ["PG"],
+      "min_experience": 1,
+      "max_experience": 3,
+      "skills_required": ["Python", "Machine Learning", "SQL", "Pandas"]
+    },
+    "package": {
+      "type": "salary",
+      "lpa": 13
+    },
+    "application": {
+      "end_date": "2026-01-28",
+      "link": "https://analytiq.ai/data-scientist"
+    }
+  },
+
+  {
+    "id": "INT_DATA_ENGINEERING_042",
+    "type": "internship",
+    "title": "Data Engineering Intern",
+    "company": "PipeData",
+    "location": "Hyderabad",
+    "work_mode": ["Office", "Hybrid"],
+    "duration_months": 6,
+    "eligibility": {
+      "education_levels": ["UG", "PG"],
+      "min_experience": 0,
+      "max_experience": 1,
+      "skills_required": ["Python", "SQL", "Git"]
+    },
+    "package": {
+      "type": "stipend",
+      "amount_per_month": 19000
+    },
+    "application": {
+      "end_date": "2026-03-02",
+      "link": "https://pipedata.com/data-eng-intern"
+    }
+  },
+
+  {
+    "id": "JOB_SOFTWARE_QA_043",
+    "type": "job",
+    "title": "Software QA Engineer",
+    "company": "TestEdge",
+    "location": "Chandigarh",
+    "work_mode": ["Office", "Hybrid"],
+    "eligibility": {
+      "education_levels": ["UG"],
+      "min_experience": 0,
+      "max_experience": 2,
+      "skills_required": ["Manual Testing", "SQL", "Git"]
+    },
+    "package": {
+      "type": "salary",
+      "lpa": 4.8
+    },
+    "application": {
+      "end_date": "2026-02-14",
+      "link": "https://testedge.com/qa-engineer"
+    }
+  },
+
+  {
+    "id": "INT_DEVOPS_SUPPORT_044",
+    "type": "internship",
+    "title": "DevOps Support Intern",
+    "company": "CloudNest",
+    "location": "Remote",
+    "work_mode": ["WFH"],
+    "duration_months": 4,
+    "eligibility": {
+      "education_levels": ["UG", "PG"],
+      "min_experience": 0,
+      "max_experience": 1,
+      "skills_required": ["Linux", "Docker", "Git"]
+    },
+    "package": {
+      "type": "stipend",
+      "amount_per_month": 17000
+    },
+    "application": {
+      "end_date": "2026-02-26",
+      "link": "https://cloudnest.com/devops-intern"
+    }
+  },
+
+  {
+    "id": "JOB_TECH_ANALYST_045",
+    "type": "job",
+    "title": "Technical Analyst",
+    "company": "SysInsights",
+    "location": "Kolkata",
+    "work_mode": ["Office", "Hybrid"],
+    "eligibility": {
+      "education_levels": ["UG", "PG"],
+      "min_experience": 0,
+      "max_experience": 2,
+      "skills_required": ["Python", "SQL", "Excel", "Communication"]
+    },
+    "package": {
+      "type": "salary",
+      "lpa": 5.5
+    },
+    "application": {
+      "end_date": "2026-03-18",
+      "link": "https://sysinsights.com/tech-analyst"
+    }
+  }
+]
+

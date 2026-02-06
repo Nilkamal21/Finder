@@ -1,0 +1,422 @@
+[
+  {
+    "id": "INSPIRE_SCHOLARSHIP_2025",
+    "name": "INSPIRE Scholarship for Higher Education",
+    "description": "Merit-based scholarship for science students.",
+    "state": "ALL",
+    "eligibility": {
+      "education_level": "UG",
+      "min_marks_percentage": 85,
+      "categories": ["GEN", "OBC", "SC", "ST"],
+      "max_family_income": 600000
+    },
+    "benefits": { "amount": 80000, "type": "annual" },
+    "documents_required": ["Marksheet", "Income Certificate", "Aadhaar Card", "Bank Passbook"],
+    "application": {
+      "start_date": "2026-02-01",
+      "end_date": "2026-04-30",
+      "official_link": "https://online-inspire.gov.in"
+    }
+  },
+
+  {
+    "id": "MAKAUT_NEED_BASED_2025",
+    "name": "MAKAUT Need-Based Scholarship",
+    "description": "Financial aid for economically weaker students under MAKAUT.",
+    "state": "West Bengal",
+    "eligibility": {
+      "education_level": "UG",
+      "min_marks_percentage": 60,
+      "categories": ["GEN", "OBC", "SC", "ST"],
+      "max_family_income": 300000
+    },
+    "benefits": { "amount": 40000, "type": "annual" },
+    "documents_required": ["College ID Card", "Income Certificate", "Marksheet", "Bank Passbook"],
+    "application": {
+      "start_date": "2026-01-15",
+      "end_date": "2026-03-15",
+      "official_link": "https://makautwb.ac.in/scholarship"
+    }
+  },
+
+  {
+    "id": "SWAMI_VIVEKANANDA_2025",
+    "name": "Swami Vivekananda Merit-cum-Means Scholarship",
+    "description": "West Bengal government scholarship for meritorious students.",
+    "state": "West Bengal",
+    "eligibility": {
+      "education_level": "UG",
+      "min_marks_percentage": 75,
+      "categories": ["GEN", "OBC", "SC", "ST"],
+      "max_family_income": 250000
+    },
+    "benefits": { "amount": 60000, "type": "annual" },
+    "documents_required": ["Marksheet", "Income Certificate", "Aadhaar Card"],
+    "application": {
+      "start_date": "2026-01-01",
+      "end_date": "2026-02-28",
+      "official_link": "https://svmcm.wb.gov.in"
+    }
+  },
+
+  {
+    "id": "OASIS_SC_ST_2025",
+    "name": "OASIS SC/ST Scholarship",
+    "description": "Post-matric scholarship for SC/ST students of West Bengal.",
+    "state": "West Bengal",
+    "eligibility": {
+      "education_level": "UG",
+      "min_marks_percentage": 50,
+      "categories": ["SC", "ST"],
+      "max_family_income": 250000
+    },
+    "benefits": { "amount": 70000, "type": "annual" },
+    "documents_required": ["Caste Certificate", "Income Certificate", "Marksheet"],
+    "application": {
+      "start_date": "2026-01-10",
+      "end_date": "2026-03-31",
+      "official_link": "https://oasis.gov.in"
+    }
+  },
+
+  {
+    "id": "CENTRAL_SECTOR_SCHOLARSHIP_2025",
+    "name": "Central Sector Scheme of Scholarship",
+    "description": "Merit-based scholarship by Government of India.",
+    "state": "ALL",
+    "eligibility": {
+      "education_level": "UG",
+      "min_marks_percentage": 80,
+      "categories": ["GEN", "OBC", "SC", "ST"],
+      "max_family_income": 800000
+    },
+    "benefits": { "amount": 100000, "type": "annual" },
+    "documents_required": ["Marksheet", "Income Certificate", "Bank Passbook"],
+    "application": {
+      "start_date": "2026-07-01",
+      "end_date": "2026-10-31",
+      "official_link": "https://scholarships.gov.in"
+    }
+  },
+
+  {
+    "id": "PMSS_SC_2025",
+    "name": "Post Matric Scholarship for SC Students",
+    "description": "Central government scholarship for SC students.",
+    "state": "ALL",
+    "eligibility": {
+      "education_level": "UG",
+      "min_marks_percentage": 50,
+      "categories": ["SC"],
+      "max_family_income": 250000
+    },
+    "benefits": { "amount": 60000, "type": "annual" },
+    "documents_required": ["Caste Certificate", "Income Certificate", "Marksheet"],
+    "application": {
+      "start_date": "2026-06-01",
+      "end_date": "2026-09-30",
+      "official_link": "https://scholarships.gov.in"
+    }
+  },
+
+  {
+    "id": "PMSS_OBC_2025",
+    "name": "Post Matric Scholarship for OBC Students",
+    "description": "Central government scholarship for OBC students.",
+    "state": "ALL",
+    "eligibility": {
+      "education_level": "UG",
+      "min_marks_percentage": 50,
+      "categories": ["OBC"],
+      "max_family_income": 250000
+    },
+    "benefits": { "amount": 50000, "type": "annual" },
+    "documents_required": ["Caste Certificate", "Income Certificate", "Marksheet"],
+    "application": {
+      "start_date": "2026-06-01",
+      "end_date": "2026-09-30",
+      "official_link": "https://scholarships.gov.in"
+    }
+  },
+
+  {
+    "id": "RELIANCE_FOUNDATION_UG_2025",
+    "name": "Reliance Foundation Undergraduate Scholarship",
+    "description": "Merit-cum-means scholarship by Reliance Foundation.",
+    "state": "ALL",
+    "eligibility": {
+      "education_level": "UG",
+      "min_marks_percentage": 60,
+      "categories": ["GEN", "OBC", "SC", "ST"],
+      "max_family_income": 1500000
+    },
+    "benefits": { "amount": 200000, "type": "annual" },
+    "documents_required": ["Marksheet", "Income Proof", "College ID"],
+    "application": {
+      "start_date": "2026-09-01",
+      "end_date": "2026-10-15",
+      "official_link": "https://www.reliancefoundation.org"
+    }
+  },
+
+  {
+    "id": "SBI_AASHA_2025",
+    "name": "SBI Asha Scholarship",
+    "description": "Need-based scholarship by SBI Foundation.",
+    "state": "ALL",
+    "eligibility": {
+      "education_level": "UG",
+      "min_marks_percentage": 60,
+      "categories": ["SC", "ST", "OBC", "GEN"],
+      "max_family_income": 600000
+    },
+    "benefits": { "amount": 75000, "type": "annual" },
+    "documents_required": ["Income Certificate", "Marksheet", "Aadhaar"],
+    "application": {
+      "start_date": "2026-08-01",
+      "end_date": "2026-09-30",
+      "official_link": "https://sbifoundation.in"
+    }
+  },
+
+  {
+    "id": "HDFC_ECSS_2025",
+    "name": "HDFC Educational Crisis Scholarship",
+    "description": "Support for students facing financial crisis.",
+    "state": "ALL",
+    "eligibility": {
+      "education_level": "UG",
+      "min_marks_percentage": 55,
+      "categories": ["GEN", "OBC", "SC", "ST"],
+      "max_family_income": 250000
+    },
+    "benefits": { "amount": 100000, "type": "one-time" },
+    "documents_required": ["Income Certificate", "Marksheet", "Medical Proof"],
+    "application": {
+      "start_date": "2025-07-15",
+      "end_date": "2025-09-15",
+      "official_link": "https://www.hdfcbank.com"
+    }
+  },
+
+  {
+    "id": "TATA_TRUSTS_UG_2025",
+    "name": "Tata Trusts Scholarship",
+    "description": "Merit-based scholarship by Tata Trusts.",
+    "state": "ALL",
+    "eligibility": {
+      "education_level": "UG",
+      "min_marks_percentage": 70,
+      "categories": ["GEN", "OBC", "SC", "ST"],
+      "max_family_income": 600000
+    },
+    "benefits": { "amount": 90000, "type": "annual" },
+    "documents_required": ["Marksheet", "Income Proof", "College Admission Letter"],
+    "application": {
+      "start_date": "2026-06-01",
+      "end_date": "2026-07-31",
+      "official_link": "https://www.tatatrusts.org"
+    }
+  },
+    {
+    "id": "KANYASHREE_K3_2025",
+    "name": "Kanyashree Prakalpa (K3)",
+    "description": "West Bengal government scholarship for female UG students.",
+    "state": "West Bengal",
+    "eligibility": {
+      "education_level": "UG",
+      "min_marks_percentage": 45,
+      "categories": ["GEN", "OBC", "SC", "ST"],
+      "max_family_income": 250000
+    },
+    "benefits": { "amount": 36000, "type": "annual" },
+    "documents_required": ["Aadhaar Card", "Income Certificate", "College ID"],
+    "application": {
+      "start_date": "2026-01-01",
+      "end_date": "2026-03-31",
+      "official_link": "https://wbkanyashree.gov.in"
+    }
+  },
+
+  {
+    "id": "AICTE_PRAGATI_2025",
+    "name": "AICTE Pragati Scholarship for Girls",
+    "description": "Scholarship for girl students pursuing technical education.",
+    "state": "ALL",
+    "eligibility": {
+      "education_level": "UG",
+      "min_marks_percentage": 50,
+      "categories": ["GEN", "OBC", "SC", "ST"],
+      "max_family_income": 800000
+    },
+    "benefits": { "amount": 50000, "type": "annual" },
+    "documents_required": ["Marksheet", "Income Certificate", "Admission Proof"],
+    "application": {
+      "start_date": "2026-08-01",
+      "end_date": "2026-10-31",
+      "official_link": "https://www.aicte-india.org"
+    }
+  },
+
+  {
+    "id": "AICTE_SAKSHAM_2025",
+    "name": "AICTE Saksham Scholarship",
+    "description": "Scholarship for specially-abled students in technical education.",
+    "state": "ALL",
+    "eligibility": {
+      "education_level": "UG",
+      "min_marks_percentage": 50,
+      "categories": ["GEN", "OBC", "SC", "ST"],
+      "max_family_income": 800000
+    },
+    "benefits": { "amount": 50000, "type": "annual" },
+    "documents_required": ["Disability Certificate", "Marksheet", "Income Proof"],
+    "application": {
+      "start_date": "2026-08-01",
+      "end_date": "2026-10-31",
+      "official_link": "https://www.aicte-india.org"
+    }
+  },
+
+  {
+    "id": "ADANI_SCHOLARSHIP_2025",
+    "name": "Adani Foundation Scholarship",
+    "description": "Merit-based scholarship by Adani Foundation.",
+    "state": "ALL",
+    "eligibility": {
+      "education_level": "UG",
+      "min_marks_percentage": 65,
+      "categories": ["GEN", "OBC", "SC", "ST"],
+      "max_family_income": 600000
+    },
+    "benefits": { "amount": 100000, "type": "annual" },
+    "documents_required": ["Marksheet", "Income Proof", "College Admission Letter"],
+    "application": {
+      "start_date": "2026-07-01",
+      "end_date": "2026-08-31",
+      "official_link": "https://www.adanifoundation.org"
+    }
+  },
+
+  {
+    "id": "INFOSYS_FOUNDATION_UG_2025",
+    "name": "Infosys Foundation Scholarship",
+    "description": "Need-based scholarship for undergraduate students.",
+    "state": "ALL",
+    "eligibility": {
+      "education_level": "UG",
+      "min_marks_percentage": 60,
+      "categories": ["GEN", "OBC", "SC", "ST"],
+      "max_family_income": 400000
+    },
+    "benefits": { "amount": 80000, "type": "annual" },
+    "documents_required": ["Income Certificate", "Marksheet", "College ID"],
+    "application": {
+      "start_date": "2026-06-15",
+      "end_date": "2026-08-15",
+      "official_link": "https://www.infosysfoundation.org"
+    }
+  },
+
+  {
+    "id": "WIPRO_CARES_2025",
+    "name": "Wipro Cares Scholarship",
+    "description": "Support for students affected by financial hardship.",
+    "state": "ALL",
+    "eligibility": {
+      "education_level": "UG",
+      "min_marks_percentage": 55,
+      "categories": ["GEN", "OBC", "SC", "ST"],
+      "max_family_income": 500000
+    },
+    "benefits": { "amount": 75000, "type": "one-time" },
+    "documents_required": ["Income Proof", "Marksheet", "Hardship Proof"],
+    "application": {
+      "start_date": "2026-07-01",
+      "end_date": "2026-09-01",
+      "official_link": "https://www.wipro.com"
+    }
+  },
+
+  {
+    "id": "GOOGLE_GENERATION_2025",
+    "name": "Generation Google Scholarship",
+    "description": "Scholarship for students in computer science fields.",
+    "state": "ALL",
+    "eligibility": {
+      "education_level": "UG",
+      "min_marks_percentage": 70,
+      "categories": ["GEN", "OBC", "SC", "ST"],
+      "max_family_income": 1200000
+    },
+    "benefits": { "amount": 100000, "type": "one-time" },
+    "documents_required": ["Resume", "Marksheet", "Essay"],
+    "application": {
+      "start_date": "2026-04-01",
+      "end_date": "2026-05-31",
+      "official_link": "https://buildyourfuture.withgoogle.com"
+    }
+  },
+
+  {
+    "id": "ONGC_SCHOLARSHIP_2025",
+    "name": "ONGC Scholarship Scheme",
+    "description": "Scholarship for meritorious SC/ST/OBC students.",
+    "state": "ALL",
+    "eligibility": {
+      "education_level": "UG",
+      "min_marks_percentage": 60,
+      "categories": ["SC", "ST", "OBC"],
+      "max_family_income": 400000
+    },
+    "benefits": { "amount": 48000, "type": "annual" },
+    "documents_required": ["Caste Certificate", "Income Certificate", "Marksheet"],
+    "application": {
+      "start_date": "2026-09-01",
+      "end_date": "2026-11-30",
+      "official_link": "https://www.ongcindia.com"
+    }
+  },
+
+  {
+    "id": "NTPC_SCHOLARSHIP_2025",
+    "name": "NTPC Scholarship Scheme",
+    "description": "Scholarship for economically weaker students.",
+    "state": "ALL",
+    "eligibility": {
+      "education_level": "UG",
+      "min_marks_percentage": 65,
+      "categories": ["SC", "ST", "OBC", "GEN"],
+      "max_family_income": 350000
+    },
+    "benefits": { "amount": 60000, "type": "annual" },
+    "documents_required": ["Income Certificate", "Marksheet", "College ID"],
+    "application": {
+      "start_date": "2026-08-01",
+      "end_date": "2026-10-31",
+      "official_link": "https://www.ntpc.co.in"
+    }
+  },
+
+  {
+    "id": "JINDAL_SCHOLARSHIP_2025",
+    "name": "Jindal Scholarship Programme",
+    "description": "Merit-cum-means scholarship by Jindal Group.",
+    "state": "ALL",
+    "eligibility": {
+      "education_level": "UG",
+      "min_marks_percentage": 70,
+      "categories": ["GEN", "OBC", "SC", "ST"],
+      "max_family_income": 500000
+    },
+    "benefits": { "amount": 90000, "type": "annual" },
+    "documents_required": ["Marksheet", "Income Proof", "Admission Letter"],
+    "application": {
+      "start_date": "2026-06-01",
+      "end_date": "2026-07-31",
+      "official_link": "https://www.jindalfoundation.org"
+    }
+  }
+]
+
+

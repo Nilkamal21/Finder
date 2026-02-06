@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Jobs & Internships</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/app.js" defer></script>
+</head>
+<body>
+
+<div class="container">
+  <h2>Jobs & Internships</h2>
+
+  <div class="card">
+    <label>Type</label>
+    <select id="opportunity_type">
+      <option value="job">Job</option>
+      <option value="internship">Internship</option>
+    </select>
+
+    <label>Education</label>
+    <select id="education">
+      <option>UG</option>
+      <option>PG</option>
+    </select>
+
+    <label>Experience (years)</label>
+    <input id="experience" type="number">
+
+    <label>Skills</label>
+    <div class="checkbox-group skills">
+      <label><input type="checkbox" value="Python"> Python</label>
+      <label><input type="checkbox" value="Flask"> Flask</label>
+      <label><input type="checkbox" value="SQL"> SQL</label>
+      <label><input type="checkbox" value="React"> React</label>
+    </div>
+
+    <label>Work Mode</label>
+    <div class="checkbox-group workmode">
+      <label><input type="checkbox" value="WFH"> WFH</label>
+      <label><input type="checkbox" value="Office"> Office</label>
+      <label><input type="checkbox" value="Hybrid"> Hybrid</label>
+    </div>
+
+    <button onclick="submitJob()">Find Opportunities</button>
+  </div>
+
+  <div id="results"></div>
+</div>
+
+</body>
+</html>

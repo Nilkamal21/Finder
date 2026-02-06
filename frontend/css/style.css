@@ -1,0 +1,98 @@
+body {
+  font-family: "Segoe UI", sans-serif;
+  background: #f4f7fb;
+}
+
+h1, h2 {
+  text-align: center;
+}
+
+.container {
+  max-width: 900px;
+  margin: auto;
+  padding: 20px;
+}
+
+.boxes {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  margin-top: 40px;
+}
+
+.box {
+  width: 220px;
+  padding: 25px;
+  border-radius: 18px;
+  color: white;
+  text-align: center;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.scheme { background: linear-gradient(135deg, #667eea, #764ba2); }
+.scholarship { background: linear-gradient(135deg, #43cea2, #185a9d); }
+.job { background: linear-gradient(135deg, #ff758c, #ff7eb3); }
+
+.card {
+  background: white;
+  padding: 25px;
+  border-radius: 16px;
+  margin-top: 20px;
+}
+
+.checkbox-group {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+}
+
+button {
+  width: 100%;
+  padding: 12px;
+  background: #222;
+  color: white;
+  border-radius: 10px;
+  border: none;
+}
+
+.result {
+  margin-top: 20px;
+  padding: 20px;
+  border-radius: 16px;
+  color: white;
+}
+
+.scheme-result { background: linear-gradient(135deg, #667eea, #764ba2); }
+.scholarship-result { background: linear-gradient(135deg, #43cea2, #185a9d); }
+.job-result { background: linear-gradient(135deg, #ff758c, #ff7eb3); }
+
+.result a {
+  color: white;
+  font-weight: bold;
+}
+.badge {
+  display: inline-block;
+  padding: 4px 10px;
+  border-radius: 12px;
+  font-size: 12px;
+  font-weight: bold;
+  margin-left: 8px;
+}
+
+.safe { background: #2ecc71; }
+.warning { background: #f1c40f; color: #000; }
+.critical { background: #e74c3c; }
+
+.section-title {
+  margin-top: 10px;
+  font-weight: bold;
+  text-decoration: underline;
+}
+
+.doc-ok { color: #2ecc71; }
+.doc-missing { color: #e74c3c; }
+
+.small {
+  font-size: 14px;
+  opacity: 0.95;
+}

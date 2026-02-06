@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Scholarships</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/app.js" defer></script>
+</head>
+<body>
+
+<div class="container">
+  <h2>Scholarships</h2>
+
+  <div class="card">
+    <label>Education</label>
+    <select id="education">
+      <option>UG</option>
+      <option>PG</option>
+    </select>
+
+    <label>Marks (%)</label>
+    <input id="marks" type="number">
+
+    <label>Category</label>
+    <select id="category">
+      <option>GEN</option>
+      <option>OBC</option>
+      <option>SC</option>
+      <option>ST</option>
+    </select>
+
+    <label>Family Income</label>
+    <input id="income" type="number">
+
+    <label>State</label>
+    <select id="state">
+      <option>West Bengal</option>
+      <option>Delhi</option>
+      <option>Maharashtra</option>
+    </select>
+
+    <label>Documents Available</label>
+    <div class="checkbox-group documents">
+      <label><input type="checkbox" value="Aadhaar Card"> Aadhaar</label>
+      <label><input type="checkbox" value="Income Certificate"> Income Certificate</label>
+      <label><input type="checkbox" value="Marksheet"> Marksheet</label>
+      <label><input type="checkbox" value="Bank Passbook"> Bank Passbook</label>
+    </div>
+
+    <button onclick="submitScholarship()">Find Scholarships</button>
+  </div>
+
+  <div id="results"></div>
+</div>
+
+</body>
+</html>

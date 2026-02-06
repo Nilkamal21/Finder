@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Government Schemes</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/app.js" defer></script>
+</head>
+<body>
+
+<div class="container">
+  <h2>Government Schemes</h2>
+
+  <div class="card">
+    <label>Age</label>
+    <input id="age" type="number">
+
+    <label>Category</label>
+    <select id="category">
+      <option>SC</option>
+      <option>ST</option>
+      <option>OBC</option>
+      <option>GEN</option>
+    </select>
+
+    <label>Family Income</label>
+    <input id="income" type="number">
+
+    <label>State</label>
+    <select id="state">
+      <option>West Bengal</option>
+      <option>Delhi</option>
+      <option>Maharashtra</option>
+    </select>
+
+    <label>Documents Available</label>
+    <div class="checkbox-group documents">
+      <label><input type="checkbox" value="Aadhaar Card"> Aadhaar</label>
+      <label><input type="checkbox" value="Income Certificate"> Income Certificate</label>
+      <label><input type="checkbox" value="Ration Card"> Ration Card</label>
+      <label><input type="checkbox" value="Bank Passbook"> Bank Passbook</label>
+    </div>
+
+    <button onclick="submitScheme()">Find Schemes</button>
+  </div>
+
+  <div id="results"></div>
+</div>
+
+</body>
+</html>

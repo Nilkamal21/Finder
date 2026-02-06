@@ -1,0 +1,461 @@
+[
+  {
+    "id": "WB_OBC_FIN_AID_2025",
+    "name": "West Bengal OBC Financial Assistance Scheme",
+    "description": "Financial assistance for OBC students and youth.",
+    "state": "West Bengal",
+    "eligibility": {
+      "min_age": 18,
+      "max_age": 30,
+      "categories": ["OBC"],
+      "max_family_income": 200000,
+      "education_levels": ["UG", "PG"]
+    },
+    "benefits": { "amount": 50000, "type": "annual" },
+    "documents_required": [
+      "OBC Certificate",
+      "Income Certificate",
+      "Aadhaar Card",
+      "Bank Passbook",
+      "Admission Proof"
+    ],
+    "application": {
+      "start_date": "2026-01-15",
+      "end_date": "2026-04-15",
+      "official_link": "https://wb.gov.in/obc-aid"
+    }
+  },
+
+  {
+    "id": "PM_KAUSHAL_VIKAS_2025",
+    "name": "Pradhan Mantri Kaushal Vikas Yojana",
+    "description": "Skill development scheme for unemployed youth.",
+    "state": "ALL",
+    "eligibility": {
+      "min_age": 18,
+      "max_age": 35,
+      "categories": ["GEN", "OBC", "SC", "ST"],
+      "max_family_income": 300000
+    },
+    "benefits": { "amount": 8000, "type": "training_stipend" },
+    "documents_required": [
+      "Aadhaar Card",
+      "Income Certificate",
+      "Unemployment Declaration"
+    ],
+    "application": {
+      "start_date": "2026-02-01",
+      "end_date": "2026-12-31",
+      "official_link": "https://pmkvyofficial.org"
+    }
+  },
+
+  {
+    "id": "WB_KANYASHREE_K2_2025",
+    "name": "Kanyashree Prakalpa K2",
+    "description": "One-time grant for unmarried girls from WB.",
+    "state": "West Bengal",
+    "eligibility": {
+      "min_age": 18,
+      "max_age": 19,
+      "categories": ["GEN", "OBC", "SC", "ST"],
+      "max_family_income": 250000,
+      "education_levels": ["UG"]
+    },
+    "benefits": { "amount": 25000, "type": "one-time" },
+    "documents_required": [
+      "Aadhaar Card",
+      "Age Proof",
+      "Income Certificate",
+      "College Admission Proof"
+    ],
+    "application": {
+      "start_date": "2026-01-01",
+      "end_date": "2026-03-31",
+      "official_link": "https://wbkanyashree.gov.in"
+    }
+  },
+
+  {
+    "id": "PM_UJJWALA_2025",
+    "name": "Pradhan Mantri Ujjwala Yojana",
+    "description": "Free LPG connection for women from BPL families.",
+    "state": "ALL",
+    "eligibility": {
+      "min_age": 18,
+      "categories": ["GEN", "OBC", "SC", "ST"],
+      "max_family_income": 150000
+    },
+    "benefits": { "amount": 1600, "type": "subsidy" },
+    "documents_required": [
+      "Aadhaar Card",
+      "BPL Card",
+      "Bank Account Details"
+    ],
+    "application": {
+      "start_date": "2026-01-01",
+      "end_date": "2026-12-31",
+      "official_link": "https://www.pmuy.gov.in"
+    }
+  },
+
+  {
+    "id": "PMAY_URBAN_2025",
+    "name": "Pradhan Mantri Awas Yojana (Urban)",
+    "description": "Housing scheme for economically weaker sections.",
+    "state": "ALL",
+    "eligibility": {
+      "min_age": 21,
+      "categories": ["GEN", "OBC", "SC", "ST"],
+      "max_family_income": 300000
+    },
+    "benefits": { "amount": 250000, "type": "housing_assistance" },
+    "documents_required": [
+      "Aadhaar Card",
+      "Income Certificate",
+      "Property Declaration"
+    ],
+    "application": {
+      "start_date": "2026-06-01",
+      "end_date": "2026-12-31",
+      "official_link": "https://pmaymis.gov.in"
+    }
+  },
+
+  {
+    "id": "WB_MINORITY_AID_2025",
+    "name": "West Bengal Minority Development Scheme",
+    "description": "Support scheme for minority communities.",
+    "state": "West Bengal",
+    "eligibility": {
+      "min_age": 18,
+      "max_age": 30,
+      "categories": ["GEN"],
+      "max_family_income": 220000,
+      "education_levels": ["UG", "PG"]
+    },
+    "benefits": { "amount": 45000, "type": "annual" },
+    "documents_required": [
+      "Minority Certificate",
+      "Income Certificate",
+      "Aadhaar Card",
+      "Bank Passbook"
+    ],
+    "application": {
+      "start_date": "2026-02-01",
+      "end_date": "2026-05-31",
+      "official_link": "https://wbmdfc.org"
+    }
+  },
+
+  {
+    "id": "PM_JEEVAN_JYOTI_2025",
+    "name": "Pradhan Mantri Jeevan Jyoti Bima Yojana",
+    "description": "Life insurance scheme for low-income citizens.",
+    "state": "ALL",
+    "eligibility": {
+      "min_age": 18,
+      "max_age": 50,
+      "categories": ["GEN", "OBC", "SC", "ST"],
+      "max_family_income": 500000
+    },
+    "benefits": { "amount": 200000, "type": "insurance" },
+    "documents_required": [
+      "Aadhaar Card",
+      "Bank Account Details"
+    ],
+    "application": {
+      "start_date": "2026-01-01",
+      "end_date": "2026-12-31",
+      "official_link": "https://www.jansuraksha.gov.in"
+    }
+  },
+
+  {
+    "id": "PM_MATERNITY_2025",
+    "name": "Pradhan Mantri Matru Vandana Yojana",
+    "description": "Maternity benefit scheme for pregnant women.",
+    "state": "ALL",
+    "eligibility": {
+      "min_age": 18,
+      "categories": ["GEN", "OBC", "SC", "ST"],
+      "max_family_income": 200000
+    },
+    "benefits": { "amount": 5000, "type": "cash_benefit" },
+    "documents_required": [
+      "Aadhaar Card",
+      "Pregnancy Certificate",
+      "Bank Account Details"
+    ],
+    "application": {
+      "start_date": "2026-01-01",
+      "end_date": "2026-12-31",
+      "official_link": "https://pmmvy.gov.in"
+    }
+  },
+
+  {
+    "id": "WB_YOUTH_SELF_EMP_2025",
+    "name": "West Bengal Youth Self Employment Scheme",
+    "description": "Loan assistance for self-employed youth.",
+    "state": "West Bengal",
+    "eligibility": {
+      "min_age": 18,
+      "max_age": 40,
+      "categories": ["GEN", "OBC", "SC", "ST"],
+      "max_family_income": 400000
+    },
+    "benefits": { "amount": 150000, "type": "loan_subsidy" },
+    "documents_required": [
+      "Aadhaar Card",
+      "Income Certificate",
+      "Business Proposal"
+    ],
+    "application": {
+      "start_date": "2026-03-01",
+      "end_date": "2026-06-30",
+      "official_link": "https://wb.gov.in/youth-emp"
+    }
+  },
+  
+  {
+    "id": "WB_SC_HOSTEL_GRANT_2025",
+    "name": "West Bengal SC Hostel Assistance Scheme",
+    "description": "Hostel and living expense support for SC students.",
+    "state": "West Bengal",
+    "eligibility": {
+      "min_age": 18,
+      "max_age": 28,
+      "categories": ["SC"],
+      "max_family_income": 200000,
+      "education_levels": ["UG", "PG"]
+    },
+    "benefits": { "amount": 72000, "type": "annual" },
+    "documents_required": [
+      "Caste Certificate",
+      "Income Certificate",
+      "Hostel Admission Proof",
+      "Aadhaar Card"
+    ],
+    "application": {
+      "start_date": "2026-02-01",
+      "end_date": "2026-04-30",
+      "official_link": "https://wb.gov.in/sc-hostel"
+    }
+  },
+
+  {
+    "id": "PM_FASAL_BIMA_2025",
+    "name": "Pradhan Mantri Fasal Bima Yojana",
+    "description": "Crop insurance scheme for farmers.",
+    "state": "ALL",
+    "eligibility": {
+      "min_age": 18,
+      "categories": ["GEN", "OBC", "SC", "ST"],
+      "max_family_income": 300000
+    },
+    "benefits": { "amount": 200000, "type": "insurance_coverage" },
+    "documents_required": [
+      "Aadhaar Card",
+      "Land Records",
+      "Bank Passbook"
+    ],
+    "application": {
+      "start_date": "2026-01-01",
+      "end_date": "2026-06-30",
+      "official_link": "https://pmfby.gov.in"
+    }
+  },
+
+  {
+    "id": "WB_ST_EDU_SUPPORT_2025",
+    "name": "West Bengal ST Education Support Scheme",
+    "description": "Education assistance for Scheduled Tribe students.",
+    "state": "West Bengal",
+    "eligibility": {
+      "min_age": 17,
+      "max_age": 30,
+      "categories": ["ST"],
+      "max_family_income": 230000,
+      "education_levels": ["UG", "PG"]
+    },
+    "benefits": { "amount": 65000, "type": "annual" },
+    "documents_required": [
+      "ST Certificate",
+      "Income Certificate",
+      "College Admission Proof"
+    ],
+    "application": {
+      "start_date": "2026-01-10",
+      "end_date": "2026-03-20",
+      "official_link": "https://wb.gov.in/st-edu"
+    }
+  },
+
+  {
+    "id": "PM_SHRAM_YOGI_2025",
+    "name": "Pradhan Mantri Shram Yogi Maandhan",
+    "description": "Pension scheme for unorganized workers.",
+    "state": "ALL",
+    "eligibility": {
+      "min_age": 18,
+      "max_age": 40,
+      "categories": ["GEN", "OBC", "SC", "ST"],
+      "max_family_income": 250000
+    },
+    "benefits": { "amount": 3000, "type": "monthly_pension" },
+    "documents_required": [
+      "Aadhaar Card",
+      "Occupation Proof",
+      "Bank Account Details"
+    ],
+    "application": {
+      "start_date": "2026-01-01",
+      "end_date": "2026-12-31",
+      "official_link": "https://maandhan.in"
+    }
+  },
+
+  {
+    "id": "WB_WIDOW_PENSION_2025",
+    "name": "West Bengal Widow Pension Scheme",
+    "description": "Monthly pension for widowed women.",
+    "state": "West Bengal",
+    "eligibility": {
+      "min_age": 18,
+      "categories": ["GEN", "OBC", "SC", "ST"],
+      "max_family_income": 180000
+    },
+    "benefits": { "amount": 1000, "type": "monthly_pension" },
+    "documents_required": [
+      "Death Certificate of Husband",
+      "Aadhaar Card",
+      "Income Certificate"
+    ],
+    "application": {
+      "start_date": "2026-01-01",
+      "end_date": "2026-12-31",
+      "official_link": "https://wb.gov.in/widow-pension"
+    }
+  },
+
+  {
+    "id": "PM_E_SHRAM_2025",
+    "name": "e-Shram Card Scheme",
+    "description": "Social security registration for unorganized workers.",
+    "state": "ALL",
+    "eligibility": {
+      "min_age": 16,
+      "max_age": 59,
+      "categories": ["GEN", "OBC", "SC", "ST"],
+      "max_family_income": 300000
+    },
+    "benefits": { "amount": 200000, "type": "accident_insurance" },
+    "documents_required": [
+      "Aadhaar Card",
+      "Mobile Number",
+      "Bank Account Details"
+    ],
+    "application": {
+      "start_date": "2026-01-01",
+      "end_date": "2026-12-31",
+      "official_link": "https://eshram.gov.in"
+    }
+  },
+
+  {
+    "id": "WB_DISABLED_SUPPORT_2025",
+    "name": "West Bengal Disability Support Scheme",
+    "description": "Financial assistance for persons with disabilities.",
+    "state": "West Bengal",
+    "eligibility": {
+      "min_age": 10,
+      "categories": ["GEN", "OBC", "SC", "ST"],
+      "max_family_income": 200000
+    },
+    "benefits": { "amount": 12000, "type": "annual" },
+    "documents_required": [
+      "Disability Certificate",
+      "Aadhaar Card",
+      "Income Certificate"
+    ],
+    "application": {
+      "start_date": "2026-02-01",
+      "end_date": "2026-05-31",
+      "official_link": "https://wb.gov.in/disability"
+    }
+  },
+
+  {
+    "id": "PM_SVANIDHI_2025",
+    "name": "PM Street Vendor’s AtmaNirbhar Nidhi",
+    "description": "Micro-loan scheme for street vendors.",
+    "state": "ALL",
+    "eligibility": {
+      "min_age": 18,
+      "categories": ["GEN", "OBC", "SC", "ST"],
+      "max_family_income": 250000
+    },
+    "benefits": { "amount": 50000, "type": "working_capital_loan" },
+    "documents_required": [
+      "Vendor Certificate",
+      "Aadhaar Card",
+      "Bank Account Details"
+    ],
+    "application": {
+      "start_date": "2026-06-01",
+      "end_date": "2026-12-31",
+      "official_link": "https://pmsvanidhi.mohua.gov.in"
+    }
+  },
+
+  {
+    "id": "WB_OLD_AGE_PENSION_2025",
+    "name": "West Bengal Old Age Pension Scheme",
+    "description": "Monthly pension for senior citizens.",
+    "state": "West Bengal",
+    "eligibility": {
+      "min_age": 60,
+      "categories": ["GEN", "OBC", "SC", "ST"],
+      "max_family_income": 200000
+    },
+    "benefits": { "amount": 1000, "type": "monthly_pension" },
+    "documents_required": [
+      "Age Proof",
+      "Aadhaar Card",
+      "Income Certificate"
+    ],
+    "application": {
+      "start_date": "2026-01-01",
+      "end_date": "2026-12-31",
+      "official_link": "https://wb.gov.in/old-age-pension"
+    }
+  },
+
+  {
+    "id": "PM_FREE_COACHING_2025",
+    "name": "Free Coaching Scheme for SC/OBC Students",
+    "description": "Free coaching for competitive exams.",
+    "state": "ALL",
+    "eligibility": {
+      "min_age": 17,
+      "max_age": 32,
+      "categories": ["SC", "OBC"],
+      "max_family_income": 600000,
+      "education_levels": ["UG", "PG"]
+    },
+    "benefits": { "amount": 100000, "type": "coaching_support" },
+    "documents_required": [
+      "Caste Certificate",
+      "Income Certificate",
+      "Educational Qualification Proof"
+    ],
+    "application": {
+      "start_date": "2026-05-01",
+      "end_date": "2026-07-31",
+      "official_link": "https://coaching.dosje.gov.in"
+    }
+  }
+]
+
+
